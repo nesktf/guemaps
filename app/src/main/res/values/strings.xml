@@ -36,11 +36,14 @@
 
     <!-- About Screen -->
     <string name="about_title">Acerca de</string>
-    <string name="about_version">BETA 0.14.1 (2026)</string>
+    <string name="about_version">BETA 0.14.2 (2026)</string>
     <string name="about_github_repo_url">https://github.com/nesktf/guemaps</string>
     <string name="about_github_repo_label">https://github.com/nesktf/guemaps</string>
     <string name="about_project_desc_title">Descripción</string>
     <string name="about_project_desc_text">Güemaps es una aplicación orientada a la visualización de líneas de transporte urbano e interurbano en Salta que busca brindar una mejor experiencia de usuario que las alternativas oficiales.</string>
+    <string name="about_disclaimer_title">Aviso importante</string>
+    <string name="about_disclaimer_text">Güemaps es una aplicación independiente y de código abierto. No es una aplicación oficial ni representa a ninguna entidad gubernamental, y no está asociada ni patrocinada por SAETA, Redbus, la Municipalidad de Salta ni el Gobierno de la Provincia de Salta. La información mostrada puede contener errores o no ser 100% precisa; utilízala sólo como una estimación.</string>
+    <string name="about_disclaimer_source">Fuente oficial de los datos: SAETA y Redbus (MiRedBus), https://salta.miredbus.com.ar/. Las noticias provienen del sitio oficial de SAETA, https://www.saetasalta.com.ar/saetaw/noticias.</string>
     <string name="about_links_title">Enlaces</string>
     <string name="about_link_github_user_title">Repositorio en GitHub</string>
     <string name="about_link_github_user_desc">Ver el código fuente y colaborar con el proyecto</string>
@@ -57,6 +60,9 @@
     <string name="about_link_api_tos_title">Términos de la API de MiRedBus</string>
     <string name="about_link_api_tos_desc">Términos y condiciones de uso para los servicios de MiRedBus</string>
     <string name="about_link_api_tos_url">https://salta.miredbus.com.ar/documentos/salta_terminosycondiciones.html</string>
+    <string name="about_link_source_title">Sitio oficial de SAETA / Redbus</string>
+    <string name="about_link_source_desc">Abrir en el navegador la fuente oficial de los datos del transporte público de Salta</string>
+    <string name="about_link_source_url">https://salta.miredbus.com.ar/</string>
     <string name="about_link_privacy_title">Política de Privacidad</string>
     <string name="about_link_privacy_desc">Conocé cómo Güemaps protege tu privacidad</string>
     <string name="about_link_privacy_url">https://guemaps.app/privacy</string>
@@ -72,7 +78,7 @@
 
     <!-- Startup Notice Dialog -->
     <string name="notice_dialog_title">Aviso</string>
-    <string name="notice_dialog_content">Esta aplicación utiliza datos provenientes de los servidores de SAETA/MiRedBus. Al utilizar esta app, usted acepta sus términos y condiciones de uso.\n\nPor favor, tenga en cuenta que la información mostrada puede no ser 100% precisa y sólo debería ser utilizada como una estimación de la realidad.</string>
+    <string name="notice_dialog_content">Esta aplicación utiliza datos de transporte público provenientes de los servicios oficiales de SAETA y Redbus (MiRedBus): https://salta.miredbus.com.ar/. Las noticias provienen del sitio oficial de SAETA: https://www.saetasalta.com.ar/saetaw/noticias.\n\nGüemaps es una aplicación independiente y de código abierto. No es una aplicación oficial ni representa a ninguna entidad gubernamental, y no está asociada ni patrocinada por SAETA, Redbus, la Municipalidad de Salta ni el Gobierno de la Provincia de Salta.\n\nAl utilizar esta app, usted acepta los términos y condiciones de uso de SAETA/MiRedBus.\n\nPor favor, tenga en cuenta que la información mostrada puede no ser 100% precisa y sólo debería ser utilizada como una estimación de la realidad.</string>
     <string name="notice_dialog_dont_show_again">No volver a mostrar</string>
 
     <!-- Map Screen & Controls -->

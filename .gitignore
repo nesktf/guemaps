@@ -9,3 +9,5 @@
 .cxx
 local.properties
 base/
+gplay/*
+!gplay/build-release.sh

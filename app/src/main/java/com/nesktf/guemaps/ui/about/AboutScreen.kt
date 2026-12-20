@@ -35,6 +35,7 @@ import androidx.compose.material.icons.filled.Mail
 import androidx.compose.material.icons.filled.Policy
 import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -162,6 +163,47 @@ fun AboutScreen(
                 }
             }
 
+            // Disclaimer Card
+            Card(
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onTertiaryContainer
+                ),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Default.Warning,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onTertiaryContainer,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = stringResource(id = R.string.about_disclaimer_title),
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+
+                    Text(
+                        text = stringResource(id = R.string.about_disclaimer_text),
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+
+                    Text(
+                        text = stringResource(id = R.string.about_disclaimer_source),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onTertiaryContainer.copy(alpha = 0.85f)
+                    )
+                }
+            }
+
             // Description Card
             Card(
                 shape = RoundedCornerShape(16.dp),
@@ -268,6 +310,18 @@ fun AboutScreen(
                         }
                     )
                     */
+
+                    AboutLinkButton(
+                        icon = Icons.Default.Public,
+                        title = stringResource(id = R.string.about_link_source_title),
+                        description = stringResource(id = R.string.about_link_source_desc),
+                        url = stringResource(id = R.string.about_link_source_url),
+                        onOpenUrl = { url ->
+                            try {
+                                uriHandler.openUri(url)
+                            } catch (_: Exception) {}
+                        }
+                    )
 
                     AboutLinkButton(
                         icon = Icons.Default.Description,

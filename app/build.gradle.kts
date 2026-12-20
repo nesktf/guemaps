@@ -13,8 +13,8 @@ android {
         applicationId = "com.nesktf.guemaps"
         minSdk = 29
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.14.1"
+        versionCode = 2
+        versionName = "0.14.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
